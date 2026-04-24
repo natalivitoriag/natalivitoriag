@@ -3,9 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=natalivitoriag&label=Profile%20views&color=0e75b6&style=flat" alt="natalivitoriag" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=natalivitoriag" alt="natalivitoriag" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/natalivitoriag" target="blank"><img src="https://img.shields.io/twitter/follow/natalivitoriag?logo=twitter&style=for-the-badge" alt="natalivitoriag" /></a> </p>
 
 - 📫 How to reach me **natalivitoriag@gmail.com**
 
