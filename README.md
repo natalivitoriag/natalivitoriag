@@ -53,7 +53,3 @@
 
 ---
 
-### 🏆 GitHub Trophies
-<p align="left">
-  <img src="https://github-profile-trophy.vercel.app/?username=natalivitoriag&theme=flat&no-frame=true&column=4" alt="GitHub Trophies" />
-</p>
